@@ -54,6 +54,10 @@
 | 5 | 车库门 AI | `sort it out`、`pull up to`、`get my hands on it` |
 | 6 | 面试候选人 | `draw a blank`、`feel for her`、`cut her some slack` |
 | 7 | 自我反思 | `knee-jerk reaction`、`love to lecture` |
+| 8 | AI 心得 | `left behind`、`old-school programming`、`takeaways` |
+| 9 | 马斯克飞行汽车 | `a dream come true`、`talk big`、`on another level` |
+| 10 | 当众出洋相 | `feel embarrassed`、`make a fool of myself` |
+| 11 | 女儿沉迷原神 | `get hooked on`、`pour energy into`、`comfort` |
 
 ## 适合谁
 
